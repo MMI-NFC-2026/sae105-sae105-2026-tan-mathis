@@ -3,61 +3,117 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact — Les Semelles du Lomont</title>
+  <title>Contact et adhésion — Les Semelles du Lomont</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <nav aria-label="Fil d'Ariane">
-      <a href="index.html">Accueil</a> / <span>Contact</span>
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><span class="logo-badge" aria-hidden="true">&#9737;</span>Les Semelles du Lomont</a>
+    <details class="site-menu">
+      <summary aria-label="Afficher ou masquer la navigation" aria-controls="site-navigation">Menu</summary>
+    </details>
+    <nav class="site-nav" id="site-navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="sorties.html">Les sorties</a></li>
+        <li><a href="le-club.html">Le club</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="index.html">Accueil</a>
+      <span aria-hidden="true">/</span>
+      <span>Contact et adhésion</span>
     </nav>
 
-    <h1>Contact</h1>
-    <p>Une question sur une sortie, une adhésion ou la vie du club ? Écrivez-nous ou passez nous voir.</p>
+    <section class="page-intro">
+      <h1>Contact et adhésion</h1>
+      <p class="page-lead">Inscription aux sorties (au plus tard le vendredi), première sortie offerte ou adhésion à 35€ par an : contactez le club ou passez à la permanence.</p>
+    </section>
 
-    <section>
-      <h2>Envoyer un message</h2>
-      <form action="#" method="post">
-        <div>
-          <label for="nom">Nom et prénom</label>
-          <input id="nom" name="nom" type="text" required>
+    <section class="page-section">
+      <form class="contact-form" action="#" method="post">
+        <div class="form-field">
+          <label for="nom">Nom</label>
+          <input id="nom" name="nom" type="text" placeholder="Votre nom" required>
         </div>
-
-        <div>
-          <label for="email">Adresse e-mail</label>
-          <input id="email" name="email" type="email" required>
+        <div class="form-field">
+          <label for="email">Courriel</label>
+          <input id="email" name="email" type="email" placeholder="vous@exemple.fr" required>
+          <p class="field-hint">Pour vous répondre — jamais transmis.</p>
         </div>
-
-        <div>
-          <label for="sujet">Sujet</label>
+        <div class="form-field">
+          <label for="telephone">Téléphone (facultatif)</label>
+          <input id="telephone" name="telephone" type="tel" placeholder="06 00 00 00 00">
+        </div>
+        <div class="form-field">
+          <label for="sujet">Objet &#9662;</label>
           <select id="sujet" name="sujet">
-            <option value="sortie">Inscription / information sur une sortie</option>
-            <option value="adhesion">Adhésion au club</option>
-            <option value="autre">Autre demande</option>
+            <option value="sortie">Inscription à une sortie</option>
+            <option value="adhesion">Adhésion</option>
+            <option value="materiel">Prêt de matériel</option>
+            <option value="autre">Autre</option>
           </select>
         </div>
-
-        <div>
+        <div class="form-field">
           <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
+          <textarea id="message" name="message" rows="5" placeholder="Précisez la sortie souhaitée, votre question ou votre demande d'adhésion..." required></textarea>
         </div>
-
-        <button type="submit">Envoyer le message</button>
+        <div class="checkbox-field">
+          <input id="consentement" name="consentement" type="checkbox" required>
+          <label for="consentement">J'accepte que ces informations soient utilisées pour répondre à mon message.</label>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="submit">Envoyer le message</button>
+        </div>
       </form>
     </section>
 
-    <section>
+    <section class="page-section">
       <h2>Nous trouver</h2>
-      <address>
-        Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans.<br>
-        Courriel : <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a><br>
-        Téléphone : <a href="tel:+33353010044">03 53 01 00 44</a>
+      <address class="contact-address">
+        <strong>Les Semelles du Lomont</strong><br>
+        Club de randonnée<br>
+        Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans<br>
+        permanence le vendredi, 18 h – 20 h<br>
+        <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a><br>
+        <a href="tel:+33353010044">03 53 01 00 44</a>
       </address>
 
-      <figure>
-        <img src="medias/item-1-les-cretes-du-lomont.avif" alt="Paysage du Lomont près de Pont-de-Roide-Vermondans">
-        <figcaption>Au cœur du secteur du Lomont et du Pays de Montbéliard.</figcaption>
-      </figure>
+      <div class="location-map-card" aria-label="Plan d'accès à la Maison des associations">
+        <div class="map-road-h">Rue des Forges</div>
+        <div class="map-road-v"></div>
+        <div class="map-pin-badge">N&deg; 12</div>
+        <div class="map-building-label">Maison des associations</div>
+      </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand"><span class="footer-compass" aria-hidden="true">&#9737;</span> Les Semelles du Lomont</p>
+        <p class="footer-role">Club de randonnée</p>
+        <p class="footer-meta">Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
+        <p class="footer-meta">permanence le vendredi, 18 h – 20 h</p>
+        <ul class="footer-contact-links">
+          <li><a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></li>
+          <li><a href="tel:+33353010044">03 53 01 00 44</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2027 Les Semelles du Lomont — association loi 1901</p>
+      </div>
+      <nav aria-label="Liens de pied de page">
+        <ul class="footer-nav">
+          <li><a href="sorties.html">Les sorties</a></li>
+          <li><a href="le-club.html">Le club</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

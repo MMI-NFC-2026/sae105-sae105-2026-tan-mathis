@@ -4,51 +4,78 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mentions légales — Les Semelles du Lomont</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <nav aria-label="Fil d'Ariane">
-      <a href="index.html">Accueil</a> / <span>Mentions légales</span>
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><span class="logo-badge" aria-hidden="true">&#9737;</span>Les Semelles du Lomont</a>
+    <details class="site-menu">
+      <summary aria-label="Afficher ou masquer la navigation" aria-controls="site-navigation">Menu</summary>
+    </details>
+    <nav class="site-nav" id="site-navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="sorties.html">Les sorties</a></li>
+        <li><a href="le-club.html">Le club</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main legal-main">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="index.html">Accueil</a>
+      <span aria-hidden="true">/</span>
+      <span>Mentions légales</span>
     </nav>
 
-    <h1>Mentions légales</h1>
-
-    <section>
-      <h2>Éditeur du site</h2>
-      <p>Les Semelles du Lomont, association régie par la loi du 1er juillet 1901.</p>
-      <address>
-        Siège social : Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans.<br>
-        Courriel : <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a>.<br>
-        Téléphone : <a href="tel:+33353010044">03 53 01 00 44</a>.
-      </address>
-      <p>Directrice de la publication : Fatou Diallo, présidente.</p>
+    <section class="page-intro">
+      <h1>Mentions légales</h1>
     </section>
 
-    <section>
+    <section class="legal-section">
+      <h2>Éditeur du site</h2>
+      <p>Association Les Semelles du Lomont, loi 1901, Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans. Directrice de la publication : Fatou Diallo.</p>
+    </section>
+
+    <section class="legal-section">
       <h2>Hébergement</h2>
       <p>Site hébergé par Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis (<a href="https://www.netlify.com">www.netlify.com</a>).</p>
     </section>
 
-    <section>
+    <section class="legal-section">
       <h2>Données personnelles</h2>
-      <p>Les données saisies dans le formulaire de contact sont utilisées uniquement pour répondre aux demandes d'information ou d'inscription aux sorties. Elles ne sont ni cédées ni vendues à des tiers, et sont conservées au maximum douze mois. Conformément au Règlement général sur la protection des données, vous pouvez exercer vos droits d'accès, de rectification et d'effacement en écrivant à <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a>.</p>
+      <p>Les données du formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni conservées au-delà d'un an. Vous pouvez demander leur suppression à <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a>.</p>
     </section>
 
-    <section>
-      <h2>Propriété intellectuelle</h2>
-      <p>Les photographies et textes de ce site sont la propriété des Semelles du Lomont et de leurs auteurs, sauf mention contraire. Toute reproduction sans autorisation est interdite.</p>
-    </section>
-
-    <section>
+    <section class="legal-section">
       <h2>Crédits</h2>
-      <p>Site réalisé par Mathis Tan, étudiant en BUT MMI, dans le cadre d’une SAÉ — client fictif.</p>
-      <ul>
-        <li>Photographies : auteurs respectifs sur Unsplash (et ressources fournies pour la SAÉ).</li>
-        <li>Vidéo : auteur respectif sur Pexels (ou aucune vidéo intégrée).</li>
-        <li>Polices : Rubik (licence SIL Open Font License, via Google Fonts).</li>
-        <li>Icônes : <a href="https://lucide.dev">Lucide</a> (licence ISC).</li>
-      </ul>
+      <p>Site réalisé par Mathis Tan, étudiant en BUT MMI, dans le cadre d'une SAÉ — client fictif. Photographies : auteurs respectifs, Unsplash. Vidéo : auteur respectif, Pexels. Polices : Rubik (SIL Open Font License). Icônes : Lucide (licence ISC).</p>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand"><span class="footer-compass" aria-hidden="true">&#9737;</span> Les Semelles du Lomont</p>
+        <p class="footer-role">Club de randonnée</p>
+        <p class="footer-meta">Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
+        <p class="footer-meta">permanence le vendredi, 18 h – 20 h</p>
+        <ul class="footer-contact-links">
+          <li><a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></li>
+          <li><a href="tel:+33353010044">03 53 01 00 44</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2027 Les Semelles du Lomont — association loi 1901</p>
+      </div>
+      <nav aria-label="Liens de pied de page">
+        <ul class="footer-nav">
+          <li><a href="sorties.html">Les sorties</a></li>
+          <li><a href="le-club.html">Le club</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

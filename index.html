@@ -4,49 +4,142 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Accueil — Les Semelles du Lomont</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <section>
-      <p>Randonnée pédestre et marche nordique dans le Pays de Montbéliard et le Lomont</p>
-      <h1>Les Semelles du Lomont</h1>
-      <p>Partez marcher en groupe sur les crêtes, forêts et vallons du Lomont et des environs, encadrés par des animateurs bénévoles attentifs au rythme de chacun.</p>
-      <a href="sorties.html">Découvrir les sorties</a>
-      <a href="contact.html">Nous contacter</a>
-      <img src="medias/accroche.avif" alt="Paysage de randonnée sur les sentiers du Lomont">
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><span class="logo-badge" aria-hidden="true">&#9737;</span>Les Semelles du Lomont</a>
+    <details class="site-menu">
+      <summary aria-label="Afficher ou masquer la navigation" aria-controls="site-navigation">Menu</summary>
+    </details>
+    <nav class="site-nav" id="site-navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="sorties.html">Les sorties</a></li>
+        <li><a href="le-club.html">Le club</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-kicker">CLUB DE RANDONNÉE</p>
+        <h1>Le Lomont à<br class="mobile-break"> vos pieds,<br class="mobile-break"> un dimanche<br class="mobile-break"> sur deux.</h1>
+        <p class="hero-lead">Des sorties encadrées pour tous les niveaux, du sentier facile au grand dénivelé. Venez marcher avec nous : la première sortie est offerte.</p>
+        <a class="btn btn-primary" href="sorties.html">Voir les prochaines sorties &rarr;</a>
+      </div>
+      <figure class="hero-media">
+        <img src="medias/accroche.avif" alt="Randonneurs face à un panorama de montagne et de vallée">
+      </figure>
     </section>
 
-    <section>
-      <h2>Prochaines sorties</h2>
-      <p>Des parcours adaptés à chaque niveau, du sentier découverte à la grande boucle sur les crêtes.</p>
+    <section class="home-section section-tinted-bleed">
+      <div class="section-header">
+        <h2>Les prochaines sorties</h2>
+        <p class="section-subtitle">Chaque sortie est encadrée par un animateur diplômé. Inscription obligatoire, au plus tard le vendredi.</p>
+      </div>
 
-      <article>
-        <img src="medias/item-1-les-cretes-du-lomont.avif" alt="Vue sur les crêtes du Lomont">
-        <h3>Les crêtes du Lomont</h3>
-        <p>Un itinéraire panoramique entre crêtes calcaires, pâturages et points de vue sur la vallée du Doubs.</p>
-        <a href="sortie-cretes-du-lomont.html">Voir la fiche sortie</a>
-      </article>
+      <div class="sorties-grid">
+        <article class="sortie-card">
+          <img class="sortie-card-img" src="medias/item-1-les-cretes-du-lomont.avif" alt="Vue sur les crêtes du Lomont">
+          <div class="sortie-card-body">
+            <span class="niveau-badge">MOYEN</span>
+            <h3>Les crêtes du Lomont</h3>
+            <p class="sortie-meta-line">&#128197; Dim. 7 mars &middot; 9 h</p>
+            <p class="sortie-meta-line">&#8599; 14 km &middot; 520 m de dénivelé</p>
+            <a class="sortie-card-link" href="sortie-cretes-du-lomont.html">Découvrir la sortie &rarr;</a>
+          </div>
+        </article>
 
-      <article>
-        <img src="medias/item-2-raquettes.avif" alt="Randonnée en raquettes au Ballon d'Alsace">
-        <h3>Raquettes au Ballon d'Alsace</h3>
-        <p>Une sortie hivernale encadrée à travers sapinières et crêtes enneigées pour découvrir la montagne autrement.</p>
-        <a href="sortie-raquettes-ballon-alsace.html">Voir la fiche sortie</a>
-      </article>
+        <article class="sortie-card">
+          <img class="sortie-card-img" src="medias/item-2-raquettes.avif" alt="Randonnée en raquettes au Ballon d'Alsace">
+          <div class="sortie-card-body">
+            <span class="niveau-badge">MOYEN</span>
+            <h3>Raquettes au Ballon d'Alsace</h3>
+            <p class="sortie-meta-line">&#128197; Dim. 14 mars &middot; 8 h 30</p>
+            <p class="sortie-meta-line">&#8599; 9 km &middot; 350 m de dénivelé</p>
+            <a class="sortie-card-link" href="sortie-raquettes-ballon-alsace.html">Découvrir la sortie &rarr;</a>
+          </div>
+        </article>
 
-      <article>
-        <img src="medias/item-3-le-tour-des-etangs.avif" alt="Sentier autour des étangs">
-        <h3>Le tour des étangs</h3>
-        <p>Une marche accessible et paisible le long des zones humides et des lisières boisées.</p>
-        <a href="sorties.html">Toutes les sorties</a>
-      </article>
+        <article class="sortie-card">
+          <img class="sortie-card-img" src="medias/item-3-le-tour-des-etangs.avif" alt="Sentier autour des étangs">
+          <div class="sortie-card-body">
+            <span class="niveau-badge">FACILE</span>
+            <h3>Le tour des étangs</h3>
+            <p class="sortie-meta-line">&#128197; Sam. 10 avr. &middot; 14 h</p>
+            <p class="sortie-meta-line">&#8599; 7 km &middot; 80 m de dénivelé</p>
+            <a class="sortie-card-link" href="sorties.html">Voir les détails &rarr;</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="section-footer-cta">
+        <a class="btn btn-secondary" href="sorties.html">Toutes les sorties du printemps &rarr;</a>
+      </div>
     </section>
 
-    <section>
-      <h2>L'esprit du club</h2>
-      <p>Association locale conviviale, Les Semelles du Lomont privilégie la découverte du patrimoine naturel, l'entraide sur le sentier et le plaisir de marcher ensemble.</p>
-      <a href="le-club.html">Découvrir le club</a>
+    <section class="home-section">
+      <h2>Votre première sortie</h2>
+      <ol class="steps-list">
+        <li class="step-card">
+          <span class="step-number">1</span>
+          <h3>Vous vous inscrivez</h3>
+          <p>Par le formulaire, ou à la permanence du vendredi soir.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-number">2</span>
+          <h3>Vous vous équipez</h3>
+          <p>De bonnes chaussures, de l'eau, un vêtement de pluie. On vous dit le reste.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-number">3</span>
+          <h3>Vous marchez</h3>
+          <p>Au rythme du groupe : personne n'est jamais laissé derrière.</p>
+        </li>
+      </ol>
+    </section>
+
+    <figure class="quote-box">
+      <blockquote>« Je suis arrivée pour une balade de sept kilomètres. Deux ans après, j'ai fait le tour du Mont-Blanc avec le club. »</blockquote>
+      <figcaption>Isabelle, adhérente depuis 2024</figcaption>
+    </figure>
+
+    <section class="adhesion-box">
+      <div>
+        <h2>Adhérer : 35€ par an</h2>
+        <p class="section-subtitle">L'adhésion comprend la licence et l'assurance fédérales, l'accès à toutes les sorties et le prêt de raquettes et de bâtons.</p>
+      </div>
+      <div>
+        <a class="btn btn-primary" href="contact.html">Adhérer au club &rarr;</a>
+      </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand"><span class="footer-compass" aria-hidden="true">&#9737;</span> Les Semelles du Lomont</p>
+        <p class="footer-role">Club de randonnée</p>
+        <p class="footer-meta">Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
+        <p class="footer-meta">permanence le vendredi, 18 h – 20 h</p>
+        <ul class="footer-contact-links">
+          <li><a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></li>
+          <li><a href="tel:+33353010044">03 53 01 00 44</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2027 Les Semelles du Lomont — association loi 1901</p>
+      </div>
+      <nav aria-label="Liens de pied de page">
+        <ul class="footer-nav">
+          <li><a href="sorties.html">Les sorties</a></li>
+          <li><a href="le-club.html">Le club</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

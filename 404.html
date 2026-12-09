@@ -4,15 +4,65 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sentier introuvable — Les Semelles du Lomont</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <p>404</p>
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><span class="logo-badge" aria-hidden="true">&#9737;</span>Les Semelles du Lomont</a>
+    <details class="site-menu">
+      <summary aria-label="Afficher ou masquer la navigation" aria-controls="site-navigation">Menu</summary>
+    </details>
+    <nav class="site-nav" id="site-navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="sorties.html">Les sorties</a></li>
+        <li><a href="le-club.html">Le club</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main error-page">
+    <p class="error-code">HORS DES SENTIERS BATTUS &middot; 404</p>
     <h1>Sentier introuvable</h1>
-    <p>Cette page n'existe pas ou a été déplacée. Le balisage s'arrête ici.</p>
-    <a href="index.html">Retour à l'accueil</a>
-    <a href="sorties.html">Voir les sorties</a>
-    <img src="medias/accroche.avif" alt="Sentier de randonnée dans le Lomont">
+    <p class="page-lead">Cette page s'est perdue en chemin. Cherchez une sortie ou retrouvez le chemin de l'accueil.</p>
+
+    <section class="page-section" aria-label="Rechercher une sortie">
+      <form class="search-form" action="sorties.html" method="get" role="search">
+        <label for="recherche-404">Un lieu, une randonnée...</label>
+        <div class="search-row">
+          <input id="recherche-404" name="q" type="search" placeholder="Un lieu, une randonnée...">
+          <button class="btn btn-primary" type="submit">Rechercher</button>
+        </div>
+      </form>
+      <div class="hero-actions">
+        <a class="btn btn-secondary" href="index.html">Retour à l'accueil</a>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand"><span class="footer-compass" aria-hidden="true">&#9737;</span> Les Semelles du Lomont</p>
+        <p class="footer-role">Club de randonnée</p>
+        <p class="footer-meta">Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
+        <p class="footer-meta">permanence le vendredi, 18 h – 20 h</p>
+        <ul class="footer-contact-links">
+          <li><a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></li>
+          <li><a href="tel:+33353010044">03 53 01 00 44</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2027 Les Semelles du Lomont — association loi 1901</p>
+      </div>
+      <nav aria-label="Liens de pied de page">
+        <ul class="footer-nav">
+          <li><a href="sorties.html">Les sorties</a></li>
+          <li><a href="le-club.html">Le club</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

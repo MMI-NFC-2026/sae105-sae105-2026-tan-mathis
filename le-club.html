@@ -4,40 +4,121 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Le club — Les Semelles du Lomont</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <nav aria-label="Fil d'Ariane">
-      <a href="index.html">Accueil</a> / <span>Le club</span>
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><span class="logo-badge" aria-hidden="true">&#9737;</span>Les Semelles du Lomont</a>
+    <details class="site-menu">
+      <summary aria-label="Afficher ou masquer la navigation" aria-controls="site-navigation">Menu</summary>
+    </details>
+    <nav class="site-nav" id="site-navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="sorties.html">Les sorties</a></li>
+        <li><a href="le-club.html" aria-current="page">Le club</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="index.html">Accueil</a>
+      <span aria-hidden="true">/</span>
+      <span>Le club</span>
     </nav>
 
-    <h1>Le club</h1>
-    <p>Les Semelles du Lomont rassemble des marcheurs de tous horizons autour de sorties régulières, sécurisées et conviviales.</p>
-
-    <figure>
-      <img src="medias/accroche.avif" alt="Sentier de randonnée sur les hauteurs">
-      <figcaption>Des sorties régulières sur les sentiers locaux.</figcaption>
-    </figure>
-
-    <section>
-      <h2>Nos valeurs</h2>
-      <ul>
-        <li>Convivialité et esprit de groupe à chaque sortie.</li>
-        <li>Respect des sentiers, de la faune et de la flore.</li>
-        <li>Progression adaptée à chacun, sans esprit de compétition.</li>
-      </ul>
+    <section class="page-intro">
+      <h1>Le club</h1>
+      <p class="page-lead">Fondé en 1987, le club compte 180 adhérents de 16 à 82 ans et propose une soixantaine de sorties par an, de la balade du samedi au séjour en montagne.</p>
     </section>
 
-    <section>
+    <section class="video-card" aria-label="Vidéo de présentation">
+      <div class="video-poster">
+        <img src="medias/item-1-les-cretes-du-lomont.avif" alt="Randonneurs sur les crêtes du Lomont">
+        <button class="video-play-btn" type="button" aria-label="Lire la vidéo Une sortie sur les crêtes">&#9654;</button>
+      </div>
+      <div class="video-card-body">
+        <p class="video-card-title">Une sortie sur les crêtes</p>
+        <p class="video-card-meta">1 min 30 &middot; Vidéo sous-titrée</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <h2>Notre histoire</h2>
+      <p class="section-subtitle">Le club est né d'un groupe de collègues de l'usine qui marchaient le dimanche matin sur le Lomont. Ils ont balisé leurs premiers sentiers avec des pots de peinture achetés en commun.</p>
+      <p class="section-subtitle">Aujourd'hui, douze animateurs bénévoles encadrent les sorties, le club entretient 40 km de sentiers balisés et organise chaque été une semaine de randonnée en montagne.</p>
+
+      <figure class="quote-box">
+        <blockquote>« On ne vient pas pour aller vite. On vient pour arriver ensemble. »</blockquote>
+        <figcaption>&mdash; Pierre Jacquot, animateur depuis 1995</figcaption>
+      </figure>
+    </section>
+
+    <section class="page-section">
       <h2>L'équipe</h2>
-      <ul>
-        <li><strong>Fatou Diallo</strong> — Présidente</li>
-        <li><strong>Pierre Jacquot</strong> — Trésorier</li>
-        <li><strong>Romain Bobillier</strong> — Secrétaire</li>
+      <ul class="team-list">
+        <li>
+          <p class="team-member-name">Fatou Diallo</p>
+          <p class="team-member-role">Présidente</p>
+        </li>
+        <li>
+          <p class="team-member-name">Pierre Jacquot</p>
+          <p class="team-member-role">Animateur</p>
+        </li>
+        <li>
+          <p class="team-member-name">Romain Bobillier</p>
+          <p class="team-member-role">Responsable des sentiers</p>
+        </li>
       </ul>
     </section>
 
-    <a href="sorties.html">Voir les prochaines sorties</a>
+    <section class="page-section">
+      <h2>Nos partenaires</h2>
+      <div class="partenaires-grid">
+        <article class="partenaire-card">
+          <div class="partenaire-badge" aria-hidden="true">&#9737;</div>
+          <div>Sports Montagne 25</div>
+        </article>
+        <article class="partenaire-card">
+          <div class="partenaire-badge" aria-hidden="true">&#11042;</div>
+          <div>Les Gîtes des Crêtes</div>
+        </article>
+        <article class="partenaire-card">
+          <div class="partenaire-badge" aria-hidden="true">&#9825;</div>
+          <div>Pharmacie de la Vallée</div>
+        </article>
+        <article class="partenaire-card">
+          <div class="partenaire-badge" aria-hidden="true">&#9728;</div>
+          <div>Office de tourisme du Lomont</div>
+        </article>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand"><span class="footer-compass" aria-hidden="true">&#9737;</span> Les Semelles du Lomont</p>
+        <p class="footer-role">Club de randonnée</p>
+        <p class="footer-meta">Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
+        <p class="footer-meta">permanence le vendredi, 18 h – 20 h</p>
+        <ul class="footer-contact-links">
+          <li><a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></li>
+          <li><a href="tel:+33353010044">03 53 01 00 44</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2027 Les Semelles du Lomont — association loi 1901</p>
+      </div>
+      <nav aria-label="Liens de pied de page">
+        <ul class="footer-nav">
+          <li><a href="sorties.html">Les sorties</a></li>
+          <li><a href="le-club.html">Le club</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
