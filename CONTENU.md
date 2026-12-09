@@ -202,7 +202,7 @@ Des chaussures de randonnée imperméables, des guêtres si vous en avez, des ga
 - Fil d’Ariane : Accueil  /  Le club
 - Titre : Le club
 - Chapô : Fondé en 1987, le club compte 180 adhérents de 16 à 82 ans et propose une soixantaine de sorties par an, de la balade du samedi au séjour en montagne.
-- Vidéo : Une sortie sur les crêtes — 1 min 30, sous-titrée (à trouver sur Pexels, recherche : « hiking group mountain ridge »)
+- Vidéo : Une sortie sur les crêtes — 1 min 30, sous-titrée (`medias/sortie-cretes.mp4`)
 
 **Notre histoire**
 
@@ -245,7 +245,7 @@ Aujourd’hui, douze animateurs bénévoles encadrent les sorties, le club entre
 - permanence le vendredi, 18 h – 20 h
 - contact@semelles-lomont.fr
 - 03 53 01 00 44
-- Plan d’accès : une image à fournir
+- Plan d’accès : schéma indicatif de la Maison des associations, 12 rue des Forges
 
 ## Mentions légales — `mentions-legales.html`
 

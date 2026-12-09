@@ -701,10 +701,18 @@ figcaption {
   font-weight: 700;
 }
 
-.partenaire-badge .icon,
-.video-play-btn .icon {
+.partenaire-badge .icon {
   width: 1.5rem;
   height: 1.5rem;
+}
+
+.club-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background-color: #000;
+  border-radius: var(--rayon-sm);
 }
 
 .video-card-meta .icon {
@@ -741,6 +749,86 @@ figcaption {
 .legal-section a .icon {
   margin-right: 0.25rem;
   vertical-align: middle;
+}
+
+.location-map-card {
+  position: relative;
+  min-height: 18rem;
+  margin-top: var(--espace-md);
+  overflow: hidden;
+  background-color: #dce8d5;
+  border: 2px solid var(--bordure-retro);
+  border-radius: var(--rayon-md);
+  box-shadow: var(--ombre-retro);
+}
+
+.map-road-h,
+.map-road-v {
+  position: absolute;
+  z-index: 1;
+  background-color: var(--surface-card);
+  border: 2px solid #d6cbb9;
+}
+
+.map-road-h {
+  z-index: 2;
+  top: 54%;
+  left: -5%;
+  width: 110%;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 12%;
+  transform: rotate(-7deg);
+  color: var(--texte-secondaire);
+  font-weight: 500;
+}
+
+.map-road-v {
+  top: -15%;
+  left: 64%;
+  width: 2.75rem;
+  height: 130%;
+  transform: rotate(16deg);
+}
+
+.map-pin-badge {
+  position: absolute;
+  z-index: 2;
+  top: 32%;
+  left: 42%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.7rem;
+  color: var(--surface-page);
+  background-color: var(--couleur-alerte);
+  border: 2px solid var(--bordure-retro);
+  border-radius: var(--rayon-pill);
+  box-shadow: 2px 2px 0 var(--bordure-retro);
+  font-weight: 700;
+}
+
+.map-building-label {
+  position: absolute;
+  z-index: 2;
+  top: 66%;
+  left: 53%;
+  max-width: 10rem;
+  padding: 0.5rem 0.75rem;
+  background-color: var(--surface-card);
+  border: 2px solid var(--bordure-retro);
+  border-radius: var(--rayon-sm);
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .map-building-label {
+    left: auto;
+    right: 4%;
+    max-width: 8rem;
+  }
 }
 
 .form-field input,

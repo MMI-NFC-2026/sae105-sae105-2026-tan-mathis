@@ -36,8 +36,10 @@
 
     <section class="video-card" aria-label="Vidéo de présentation">
       <div class="video-poster">
-        <img src="medias/item-1-les-cretes-du-lomont.avif" alt="Randonneurs sur les crêtes du Lomont">
-        <button class="video-play-btn" type="button" aria-label="Lire la vidéo Une sortie sur les crêtes"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg></button>
+        <video class="club-video" controls playsinline preload="metadata" poster="medias/item-1-les-cretes-du-lomont.avif" aria-label="Une sortie sur les crêtes">
+          <source src="medias/sortie-cretes.mp4" type="video/mp4">
+          Votre navigateur ne prend pas en charge la lecture des vidéos.
+        </video>
       </div>
       <div class="video-card-body">
         <p class="video-card-title">Une sortie sur les crêtes</p>
