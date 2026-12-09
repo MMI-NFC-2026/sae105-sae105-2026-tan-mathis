@@ -46,6 +46,22 @@ img {
   display: block;
 }
 
+.icon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.logo-badge .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
 /* Header */
 .site-header {
   position: relative;
@@ -379,6 +395,14 @@ img {
   margin: 0;
   color: var(--texte-secondaire);
   font-size: 0.95rem;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.sortie-meta-line span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
 }
 
 .sortie-card-link {
@@ -390,6 +414,7 @@ img {
   min-height: 44px;
   display: inline-flex;
   align-items: center;
+  gap: 0.4rem;
 }
 
 .section-footer-cta {
@@ -604,6 +629,9 @@ figcaption {
 }
 
 .info-list dt {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
   font-size: 0.8125rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -630,6 +658,17 @@ figcaption {
   display: flex;
   flex-direction: column;
   gap: var(--espace-xs);
+}
+
+.clean-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.parcours-check {
+  margin-top: 0.2rem;
+  color: var(--couleur-primaire);
 }
 
 /* Partenaires */
@@ -662,6 +701,17 @@ figcaption {
   font-weight: 700;
 }
 
+.partenaire-badge .icon,
+.video-play-btn .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.video-card-meta .icon {
+  margin-right: 0.35rem;
+  vertical-align: middle;
+}
+
 /* Formulaire & contact */
 .contact-form,
 .search-form {
@@ -685,6 +735,12 @@ figcaption {
   margin: 0;
   font-size: 0.875rem;
   color: var(--texte-secondaire);
+}
+
+.contact-address .icon,
+.legal-section a .icon {
+  margin-right: 0.25rem;
+  vertical-align: middle;
 }
 
 .form-field input,
@@ -779,6 +835,11 @@ figcaption {
   color: var(--surface-page);
 }
 
+.footer-brand .logo-badge {
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
 .footer-role {
   font-weight: 700;
   margin: 0 0 var(--espace-xs);
@@ -789,6 +850,17 @@ figcaption {
   margin: 0 0 0.35rem;
   color: var(--surface-page);
   opacity: 0.9;
+}
+
+.footer-meta-icon {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.footer-meta-icon .icon {
+  margin-top: 0.2rem;
+  color: var(--couleur-accent);
 }
 
 .footer-contact-links {
@@ -806,6 +878,7 @@ figcaption {
   min-height: 44px;
   display: inline-flex;
   align-items: center;
+  gap: 0.5rem;
 }
 
 .footer-nav {
