@@ -3,70 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact et adhésion — Les Semelles du Lomont</title>
+  <title>Contact — Les Semelles du Lomont</title>
 </head>
 <body>
   <main>
     <nav aria-label="Fil d'Ariane">
-      <a href="index.html">Accueil</a> / <span>Contact et adhésion</span>
+      <a href="index.html">Accueil</a> / <span>Contact</span>
     </nav>
 
-    <h1>Contact et adhésion</h1>
-    <p>Une question sur une sortie, le niveau demandé, l'adhésion ? Écrivez-nous, ou passez à la permanence du vendredi soir.</p>
+    <h1>Contact</h1>
+    <p>Une question sur une sortie, une adhésion ou la vie du club ? Écrivez-nous ou passez nous voir.</p>
 
-    <form action="#" method="post">
-      <div>
-        <label for="nom">Nom</label>
-        <input type="text" id="nom" name="nom" required>
-      </div>
+    <section>
+      <h2>Envoyer un message</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="nom">Nom et prénom</label>
+          <input id="nom" name="nom" type="text" required>
+        </div>
 
-      <div>
-        <label for="courriel">Courriel</label>
-        <input type="email" id="courriel" name="courriel" required>
-        <p>Pour vous répondre jamais transmis.</p>
-      </div>
+        <div>
+          <label for="email">Adresse e-mail</label>
+          <input id="email" name="email" type="email" required>
+        </div>
 
-      <div>
-        <label for="telephone">Téléphone (facultatif)</label>
-        <input type="tel" id="telephone" name="telephone">
-      </div>
+        <div>
+          <label for="sujet">Sujet</label>
+          <select id="sujet" name="sujet">
+            <option value="sortie">Inscription / information sur une sortie</option>
+            <option value="adhesion">Adhésion au club</option>
+            <option value="autre">Autre demande</option>
+          </select>
+        </div>
 
-      <fieldset>
-        <legend>Objet</legend>
-        <label><input type="radio" name="objet" value="inscription"> Inscription à une sortie</label>
-        <label><input type="radio" name="objet" value="adhesion"> Adhésion</label>
-        <label><input type="radio" name="objet" value="pret-materiel"> Prêt de matériel</label>
-        <label><input type="radio" name="objet" value="autre"> Autre</label>
-      </fieldset>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
 
-      <div>
-        <label for="message">Message</label>
-        <textarea id="message" name="message" required></textarea>
-      </div>
-
-      <div>
-        <input type="checkbox" id="rgpd" name="rgpd" required>
-        <label for="rgpd">J'accepte que mes données servent uniquement à traiter ma demande.</label>
-      </div>
-
-      <button type="submit">Envoyer le message</button>
-    </form>
+        <button type="submit">Envoyer le message</button>
+      </form>
+    </section>
 
     <section>
       <h2>Nous trouver</h2>
       <address>
-        Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans<br>
-        permanence le vendredi, 18 h – 20 h<br>
-        <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a><br>
-        <a href="tel:+33353010044">03 53 01 00 44</a>
+        Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans.<br>
+        Courriel : <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a><br>
+        Téléphone : <a href="tel:+33353010044">03 53 01 00 44</a>
       </address>
 
       <figure>
-        <p>N° 12</p>
-        <p>Rue des Forges</p>
-        <p>Maison des associations</p>
-        <p>12 rue des Forges 25150 Pont-de-Roide-Vermondans</p>
-        <figcaption>Schéma indicatif, non à l'échelle</figcaption>
+        <img src="medias/item-1-les-cretes-du-lomont.avif" alt="Paysage du Lomont près de Pont-de-Roide-Vermondans">
+        <figcaption>Au cœur du secteur du Lomont et du Pays de Montbéliard.</figcaption>
       </figure>
     </section>
   </main>
