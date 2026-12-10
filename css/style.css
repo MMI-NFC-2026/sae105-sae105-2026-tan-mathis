@@ -417,6 +417,38 @@ img {
   gap: 0.4rem;
 }
 
+.home-featured-carousel .carousel-selector {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.home-featured-carousel .carousel-viewport {
+  overflow-x: auto;
+  border-radius: var(--rayon-md);
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+}
+
+.home-featured-carousel .carousel-track {
+  display: flex;
+  gap: var(--espace-xs);
+  padding: 0.35rem;
+}
+
+.home-featured-carousel .carousel-slide {
+  flex: 0 0 85%;
+  min-width: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.home-featured-carousel .carousel-viewport:focus-visible {
+  outline: 3px solid var(--couleur-accent);
+  outline-offset: 3px;
+}
+
 /* Cartes Nos niveaux */
 .niveau-card {
   margin-bottom: 0;
@@ -1054,6 +1086,10 @@ figcaption {
 @media (prefers-reduced-motion: reduce) {
   .btn {
     transition: none;
+  }
+
+  .home-featured-carousel .carousel-viewport {
+    scroll-behavior: auto;
   }
 
   .btn:hover,
