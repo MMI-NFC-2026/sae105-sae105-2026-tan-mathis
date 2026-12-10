@@ -417,6 +417,22 @@ img {
   gap: 0.4rem;
 }
 
+/* Cartes Nos niveaux */
+.niveau-card {
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.niveau-public {
+  margin: auto 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(28, 26, 23, 0.2);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
 .section-footer-cta {
   margin-top: var(--espace-md);
 }
