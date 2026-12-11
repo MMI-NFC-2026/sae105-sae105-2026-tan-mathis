@@ -16,5 +16,6 @@ Le site est facile d'accès, facile à naviguer dessus et simple à prendre en m
 J'ai utilisé le format `.avif` pour les visuels et les icônes afin d'alléger le chargement. En revanche, la vidéo téléchargée lagguait au départ car elle était trop lourde : j'ai dû la convertir et la réduire (en `.webm` / 720p) pour qu'elle reste fluide sans faire exploser le poids de la page.
 ## Le JavaScript
 J'ai tout fait pour éviter le JavaScript, en privilégiant du HTML/CSS natif (par exemple `<details>`/`<summary>` pour le menu et les formulaires classiques), et j'ai demandé à l'IA de m'aider pour les parties où je voulais garder la solution la plus simple sans script complexe.
+Pour la partie Issus 3, j'ai préféré utiliser JavaScript pour appliquer ce que l'on a appris lors du TP5 en développement web
 ## L’IA
 J'ai utilisé l'IA pour générer des prompts Figma (notamment pour les partenaires et la section « Nos niveaux »), corriger des détails de CSS et comprendre comment intégrer la vidéo. Ce que j'ai retenu : il faut toujours vérifier le code généré dans le navigateur et l'adapter à ses propres fichiers et classes.

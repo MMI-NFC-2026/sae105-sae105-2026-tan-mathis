@@ -1098,3 +1098,56 @@ figcaption {
     transform: none;
   }
 }
+
+/* Lightbox fiches sorties */
+.fiche-cover img,
+.gallery-item img {
+  cursor: zoom-in;
+}
+
+.photo-lightbox {
+  width: min(94vw, 960px);
+  max-height: 92vh;
+  margin: auto;
+  padding: var(--espace-md);
+  background-color: var(--surface-page);
+  color: var(--texte-principal);
+  border: 2px solid var(--bordure-retro);
+  border-radius: var(--rayon-md);
+  box-shadow: var(--ombre-retro);
+}
+
+.photo-lightbox::backdrop {
+  background-color: rgba(28, 26, 23, 0.82);
+}
+
+.lightbox-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lightbox-figure img {
+  max-height: 68vh;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border: 2px solid var(--bordure-retro);
+  border-radius: var(--rayon-sm);
+}
+
+.lightbox-caption {
+  margin-top: var(--espace-xs);
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--texte-secondaire);
+}
+
+.lightbox-controls {
+  margin-top: var(--espace-sm);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--espace-xs);
+}
