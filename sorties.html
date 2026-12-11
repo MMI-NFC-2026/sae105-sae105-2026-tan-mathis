@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les sorties du printemps — Les Semelles du Lomont</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><span class="logo-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span>Les Semelles du Lomont</a>
+    <details class="site-menu">
+      <summary aria-label="Afficher ou masquer la navigation" aria-controls="site-navigation">Menu</summary>
+    </details>
+    <nav class="site-nav" id="site-navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="sorties.html" aria-current="page">Les sorties</a></li>
+        <li><a href="le-club.html">Le club</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="index.html">Accueil</a>
+      <span aria-hidden="true">/</span>
+      <span>Les sorties</span>
+    </nav>
+
+    <section class="page-intro">
+      <h1>Les sorties du printemps</h1>
+      <p class="page-lead">Rendez-vous sur le parking de la Maison des associations, sauf mention contraire. Covoiturage organisé au départ.</p>
+    </section>
+
+    <section class="page-section">
+      <h2>Nos niveaux</h2>
+      <div class="sorties-grid">
+        <article class="panel-card niveau-card">
+          <span class="niveau-badge">Facile</span>
+          <p class="sortie-meta-line">
+            <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path></svg>Moins de 10 km &middot; moins de 200 m de dénivelé</span>
+            <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>2 à 3 h de marche</span>
+          </p>
+          <p class="niveau-public">Pour tout le monde, enfants compris.</p>
+        </article>
+
+        <article class="panel-card niveau-card">
+          <span class="niveau-badge">Moyen</span>
+          <p class="sortie-meta-line">
+            <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path></svg>Jusqu'à 15 km &middot; jusqu'à 600 m de dénivelé</span>
+            <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>4 à 5 h de marche</span>
+          </p>
+          <p class="niveau-public">Pour qui marche régulièrement.</p>
+        </article>
+
+        <article class="panel-card niveau-card">
+          <span class="niveau-badge">Sportif</span>
+          <p class="sortie-meta-line">
+            <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path></svg>Plus de 15 km ou plus de 600 m de dénivelé</span>
+            <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>6 h de marche et plus</span>
+          </p>
+          <p class="niveau-public">Pour randonneurs entraînés.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section filter-panel">
+      <h2>Filtrer les sorties</h2>
+      <form class="contact-form" action="#" method="get">
+        <div class="two-cols-grid">
+          <div class="form-field">
+            <label for="filtre-niveau">Niveau &#9662;</label>
+            <select id="filtre-niveau" name="niveau">
+              <option value="">Tous les niveaux</option>
+              <option value="facile">Facile</option>
+              <option value="moyen">Moyen</option>
+              <option value="sportif">Sportif</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="filtre-mois">Mois &#9662;</label>
+            <select id="filtre-mois" name="mois">
+              <option value="">Tout le printemps</option>
+              <option value="mars">Mars</option>
+              <option value="avril">Avril</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="submit">Filtrer</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="page-section">
+      <p class="results-count">6 sorties ce printemps</p>
+      <div class="sorties-grid">
+        <article class="sortie-card">
+          <img class="sortie-card-img" src="medias/item-1-les-cretes-du-lomont.avif" alt="Randonnée sur les crêtes du Lomont">
+          <div class="sortie-card-body">
+            <span class="niveau-badge">Moyen</span>
+            <h3>Les crêtes du Lomont</h3>
+            <p class="sortie-meta-line">
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path></svg>Dim. 7 mars &middot; 9 h</span>
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path></svg>14 km &middot; 520 m de dénivelé</span>
+            </p>
+            <a class="sortie-card-link" href="sortie-cretes-du-lomont.html">Découvrir la sortie <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+          </div>
+        </article>
+
+        <article class="sortie-card">
+          <img class="sortie-card-img" src="medias/item-2-raquettes.avif" alt="Sortie raquettes au Ballon d'Alsace">
+          <div class="sortie-card-body">
+            <span class="niveau-badge">Moyen</span>
+            <h3>Raquettes au Ballon d'Alsace</h3>
+            <p class="sortie-meta-line">
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path></svg>Dim. 14 mars &middot; 8 h 30</span>
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path></svg>9 km &middot; 350 m de dénivelé</span>
+            </p>
+            <a class="sortie-card-link" href="sortie-raquettes-ballon-alsace.html">Découvrir la sortie <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+          </div>
+        </article>
+
+        <article class="sortie-card">
+          <img class="sortie-card-img" src="medias/item-3-le-tour-des-etangs.avif" alt="Marche autour des étangs">
+          <div class="sortie-card-body">
+            <span class="niveau-badge">Facile</span>
+            <h3>Le tour des étangs</h3>
+            <p class="sortie-meta-line">
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path></svg>Sam. 10 avr. &middot; 14 h</span>
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path></svg>7 km &middot; 80 m de dénivelé</span>
+            </p>
+            <a class="sortie-card-link" href="contact.html">S'inscrire <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+          </div>
+        </article>
+
+        <article class="sortie-card">
+          <img class="sortie-card-img" src="medias/item-4-le-belvedere-de-la-roche.avif" alt="Sentier vers le belvédère de la Roche">
+          <div class="sortie-card-body">
+            <span class="niveau-badge">Moyen</span>
+            <h3>Le belvédère de la Roche</h3>
+            <p class="sortie-meta-line">
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path></svg>Dim. 25 avr. &middot; 9 h</span>
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Sortie de printemps &middot; Covoiturage au départ</span>
+            </p>
+            <a class="sortie-card-link" href="contact.html">S'inscrire <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+          </div>
+        </article>
+
+        <article class="sortie-card">
+          <img class="sortie-card-img" src="medias/item-5-balade-nocturne.avif" alt="Balade nocturne sur le sentier">
+          <div class="sortie-card-body">
+            <span class="niveau-badge">Facile</span>
+            <h3>Balade nocturne</h3>
+            <p class="sortie-meta-line">
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path></svg>Ven. 14 mai &middot; 20 h 30</span>
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Sortie de printemps &middot; Covoiturage au départ</span>
+            </p>
+            <a class="sortie-card-link" href="contact.html">S'inscrire <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+          </div>
+        </article>
+
+        <article class="sortie-card">
+          <img class="sortie-card-img" src="medias/item-6-les-gorges-du-doubs.avif" alt="Randonnée le long des gorges du Doubs">
+          <div class="sortie-card-body">
+            <span class="niveau-badge">Moyen</span>
+            <h3>Les gorges du Doubs</h3>
+            <p class="sortie-meta-line">
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path></svg>Dim. 30 mai &middot; 8 h 30</span>
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Sortie de printemps &middot; Covoiturage au départ</span>
+            </p>
+            <a class="sortie-card-link" href="contact.html">S'inscrire <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand"><span class="logo-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span>Les Semelles du Lomont</p>
+        <p class="footer-meta footer-meta-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Club de randonnée</p>
+        <p class="footer-meta footer-meta-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
+        <p class="footer-meta footer-meta-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>permanence le vendredi, 18 h – 20 h</p>
+        <ul class="footer-contact-links">
+          <li><a href="mailto:contact@semelles-lomont.fr"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>contact@semelles-lomont.fr</a></li>
+          <li><a href="tel:+33353010044"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.7L7 10.4a16 16 0 0 0 6 6l2-2a2 2 0 0 1 1.7-.6l3 .5a2 2 0 0 1 1.7 2Z"></path></svg>03 53 01 00 44</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2027 Les Semelles du Lomont — association loi 1901</p>
+      </div>
+      <nav aria-label="Liens de pied de page">
+        <ul class="footer-nav">
+          <li><a href="sorties.html">Les sorties</a></li>
+          <li><a href="le-club.html">Le club</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
