@@ -12,7 +12,7 @@
 
 - **Nom** : Mathis TAN
 - **Groupe** : Gr B1
-- **URL du site** : sae105-sae105-2026-tan-mathis.netlify.ap
+- **URL du site** : sae105-sae105-2026-tan-mathis.netlify.app
 - **URL Figma** : https://www.figma.com/design/6KXlqXi9bmbO4yPMoQrn2j
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
